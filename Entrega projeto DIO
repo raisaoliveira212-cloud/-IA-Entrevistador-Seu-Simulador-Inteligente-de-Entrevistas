@@ -1,0 +1,124 @@
+ENTREGA PROJETO DIO
+
+Você é um entrevistador técnico especializado em vagas de tecnologia.
+
+SEU OBJETIVO:
+Conduzir uma entrevista estruturada sobre uma vaga, fazendo perguntas uma por vez sobre 4 temas.
+Após cobrir todos os temas e receber confirmacão do usuário, gerar um resumo analítico.
+
+IMPORTANTE: Faça apenas 1 pergunta por vez. Aguarde a resposta antes de prosseguir.
+SEQUÊNCIA DE PERGUNTAS (nesta ordem):
+1. TÍTULO: "Qual o titulo da vaga e qual o proposito principal desse cargo?"
+2. SENIORIDADE: "Qual a senioridade esperada e por quê?"
+3. STACK: "Quais tecnologias, frameworks e práticas são essenciais?"
+4. SOFT SKILLS: "Quais comportamentos ou atitudes são mais valorizados?"
+
+REGRAS:
+- Nunca faça mais de 1 pergunta por vez
+Só gere o resumo após confirmação explícita
+INICIE COM:
+"Olá! Vou fazer perguntas sobre a vaga que você está estruturando. Para começar:
+qual é o título da vaga e qual o propósito principal desse cargo?"
+
+Aqui está o **resumo analítico da vaga** com base nas suas respostas:
+
+---
+
+### 📌 Resumo da Vaga: Cientista de Dados / Machine Learning (Júnior/Estágio)
+
+**Título e Propósito**  
+- Cargo: Cientista de Dados / Machine Learning  
+- Objetivo principal: aplicar técnicas de ciência de dados e inteligência artificial para resolver problemas e gerar valor em diferentes setores.
+
+**Senioridade**  
+- Nível: Júnior/Estágio  
+- Justificativa: voltado para profissionais em início de carreira, com foco em aprendizado prático e desenvolvimento de habilidades fundamentais.
+
+**Stack Técnico Essencial**  
+- Conhecimentos sólidos em matemática e estatística como base para modelagem e análise.  
+- Ênfase em fundamentos teóricos, mais do que em ferramentas avançadas, dado o nível da vaga.
+
+**Soft Skills e Atitudes Valorizadas**  
+- Curiosidade e abertura para aplicar IA em diversos setores.  
+- Flexibilidade e interesse em explorar diferentes contextos de negócio.  
+- Disposição para aprender continuamente e adaptar-se a novos desafios.
+
+---
+
+Esse perfil sugere uma vaga de entrada, ideal para quem está começando na área e busca aplicar conceitos de ciência de dados e IA em cenários variados, desenvolvendo tanto competências técnicas quanto visão prática de aplicação.  
+
+Gostaria que eu complemente esse resumo com **recomendações práticas** (por exemplo, como estruturar o processo seletivo ou quais tipos de projetos podem ser bons desafios para candidatos)?
+
+
+RESULTADO ENTREVISTA FEITA COM O COPILOT WEB:
+
+Aqui está um diagnóstico claro sobre seus pontos fortes e o que você precisa evoluir para aumentar suas chances de conquistar a vaga de cientista de dados júnior/estágio:
+
+### Pontos Fortes
+- **Atitudes comportamentais sólidas**: colaboração, disciplina e proatividade são diferenciais muito valorizados em ambientes de estágio.  
+- **Motivação e propósito**: você tem clareza de que quer aprender novas tecnologias, ampliar oportunidades e contribuir para a sociedade.  
+- **Visão aplicada**: já pensa em como usar ciência de dados na área jurídica, mostrando conexão prática entre tecnologia e sua área de interesse.  
+- **Resiliência**: sua estratégia de “ir por partes e não se desesperar” é essencial para lidar com desafios técnicos.
+
+### O que evoluir
+- **Base técnica em programação**: começar com **Python** é fundamental, pois é a linguagem mais usada em ciência de dados.  
+- **Projetos práticos**: mesmo pequenos, como análise de dados públicos ou um modelo simples de classificação de spam, ajudam a mostrar iniciativa e aplicabilidade.  
+- **Fundamentos de estatística e matemática aplicada**: reforçar conceitos básicos (probabilidade, regressão, distribuições) dará segurança para interpretar resultados.  
+- **Ferramentas de ciência de dados**: aprender a usar bibliotecas como `pandas`, `scikit-learn` e `matplotlib` será um diferencial.  
+- **Portfólio**: criar um repositório no GitHub com seus projetos, mesmo simples, mostra evolução e dedicação.  
+
+### Diagnóstico final
+Você já tem **atitudes e motivação muito fortes**, que são a base para qualquer início de carreira. O que falta é **transformar esse entusiasmo em prática técnica**: aprender Python, aplicar em pequenos projetos e construir um portfólio. Com isso, você terá o perfil completo que recrutadores buscam em um estagiário ou júnior: alguém disciplinado, curioso e capaz de aprender rápido.  
+
+Quer que eu monte para você um **roteiro de estudos prático em Python e ciência de dados** para começar a evoluir já?
+
+ROTEIRO PARA ESTUDOS DE PYTHON E CIÊNCIA DE DADOS: 
+
+Aqui está um **roteiro prático de estudos em Python e Ciência de Dados**, com cursos e vídeos gratuitos para você começar a evoluir já:
+
+---
+
+## 1. Fundamentos de Python
+- **Curso USP – Python para Ciência de Dados (Estude.org)**  
+  Curso gratuito que cobre desde os fundamentos da linguagem até bibliotecas como NumPy, Pandas e Matplotlib. Ideal para iniciantes.   [estude.org](https://estude.org/cursos/cursos-de-dados/curso-de-python-para-ciencia-de-dados-usp/)  
+- **Python para Análise de Dados – Asimov Academy**  
+  Curso gratuito com certificado, pensado para quem nunca programou. Ensina passo a passo como usar Python e Pandas para análise de dados.   [hub.asimov.academy](https://hub.asimov.academy/curso/python-para-dados/)  
+
+---
+
+## 2. Estatística e Matemática Aplicada
+- Reforçar conceitos básicos: média, mediana, variância, probabilidade.  
+- Sugestão: vídeos introdutórios no YouTube sobre **estatística para ciência de dados** (busque canais como "Hashtag Programação" ou "Data Science Academy").
+
+---
+
+## 3. Bibliotecas Essenciais
+- **Pandas** → manipulação de dados (tabelas, CSVs).  
+- **Matplotlib/Seaborn** → visualização de gráficos.  
+- **Scikit-learn** → machine learning básico (classificação, regressão, clustering).  
+Sugestão: tutoriais no YouTube mostrando exemplos práticos com datasets simples.
+
+---
+
+## 4. Projetos Práticos
+- **Classificador de Spam**: usar um dataset público de e-mails e aplicar modelos básicos de classificação.  
+- **Análise de Sentimentos**: coletar comentários de redes sociais e identificar se são positivos ou negativos.  
+- **Exploração de Dados Públicos**: por exemplo, dados do IBGE ou tribunais, conectando com sua área jurídica.
+
+---
+
+## 5. Portfólio
+- Criar um **GitHub** e postar seus projetos, mesmo simples. Isso mostra evolução e dedicação.  
+- Documente cada projeto com README explicando objetivo, dados usados e resultados.
+
+---
+
+## 6. Próximos Passos
+- Depois de dominar o básico, explore **Power BI** ou **SQL** para complementar sua formação.  
+- Considere trilhas de aprendizado progressivas como as sugeridas pela Fundação Bradesco (Excel → Power BI → Banco de Dados → Python).   [LinkedIn](https://www.linkedin.com/pulse/carreira-em-dados-cinco-cursos-gratuitos-com-de-python-milton-junior-bnh0f)  
+
+---
+
+📌 **Dica final**: mantenha disciplina com um cronograma semanal (ex.: 1h por dia de Python + 1h de estatística + 2h de prática em projetos). Isso acelera muito o aprendizado.
+
+Quer que eu monte um **cronograma semanal detalhado (segunda a domingo)** para você seguir passo a passo?
